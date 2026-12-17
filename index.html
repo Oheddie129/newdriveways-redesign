@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewDriveways | Alberta's -40°C Rated Asphalt Specialists</title>
+    <link rel="icon" href="assets/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="glass-header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo-link">
+                    <img src="assets/logo.png" alt="NewDriveways Logo" class="white-logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#restoration">Before & After</a></li>
+                    <li><a href="#estimator">Estimator</a></li>
+                    <li><a href="#specs">Specs</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="tel:+18255563233" class="phone-link">+1 (825) 556-3233</a>
+                    <a href="#quote" class="btn btn-primary">Free Estimate</a>
+                </div>
+                <button class="mobile-toggle" aria-label="Toggle Menu"><span></span></button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container grid-2">
+                <div class="hero-content reveal">
+                    <span class="eyebrow">Alberta Owned & Operated</span>
+                    <h1>Built for -40°C.<br>Priced Like Neighbors.</h1>
+                    <p class="subcopy">We don't just lay asphalt; we engineer it for the Alberta freeze-thaw cycle. From residential driveways to commercial lots, we provide 16+ years of honest work that actually lasts.</p>
+                    <div class="hero-filters">
+                        <button class="filter-pill active" data-type="all">All Work</button>
+                        <button class="filter-pill" data-type="residential">Residential</button>
+                        <button class="filter-pill" data-type="commercial">Commercial</button>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#quote" class="btn btn-primary">Get a Free Estimate</a>
+                        <a href="tel:+18255563233" class="btn btn-outline">Talk to the Crew</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal">
+                    <div class="image-frame">
+                        <img src="assets/hero-driveway.jpg" alt="Luxury Alberta Driveway">
+                        <div class="craft-badge">16+ Years Craft</div>
+                    </div>
+                </div>
+            </div>
+            <div class="stat-strip">
+                <div class="container">
+                    <div class="stat-item"><span class="stat-num" data-val="16">0</span><span class="stat-plus">+</span><p>Years in Alberta</p></div>
+                    <div class="stat-item"><span class="stat-num" data-val="40">0</span><span class="stat-unit">°C</span><p>Freeze-Thaw Rated</p></div>
+                    <div class="stat-item"><span class="stat-num" data-val="2">0</span><span class="stat-unit">-Year</span><p>Warranty</p></div>
+                    <div class="stat-item"><span class="stat-num" data-val="1">0</span><span class="stat-unit">M</span><p>Liability Insured</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust-bar">
+            <div class="container">
+                <div class="trust-icons">
+                    <span>ACSA Member</span>
+                    <span>WCB Insured</span>
+                    <span>$1M Liability</span>
+                    <span>2-Year Warranty</span>
+                    <span>30-Day Guarantee</span>
+                    <span>Credit / Cash / Cheque</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="restoration" class="comparison-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Restore, Don't Replace</h2>
+                    <p>Alberta weather oxidizes asphalt fast. Restoring early saves you over 65% compared to a full tear-out. See the difference our oil-based sealcoat makes.</p>
+                </div>
+                <div class="slider-container">
+                    <div class="before-after-slider">
+                        <div class="img background-img" style="background-image: url('assets/after-driveway.jpg');">
+                            <span class="label after">After: Hot-Pour & Oil-Based Coat</span>
+                        </div>
+                        <div class="img foreground-img" style="background-image: url('assets/before-driveway.jpg');">
+                            <span class="label before">Before: Oxidized & Cracked</span>
+                        </div>
+                        <input type="range" min="1" max="100" value="50" class="slider" id="compare-slider">
+                        <div class="slider-button"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services-grid reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Core Services</h2>
+                    <p>One crew. Start to finish. No subcontractors, just honest Alberta labor.</p>
+                </div>
+                <div class="bento-grid">
+                    <div class="service-card" data-cat="residential commercial">
+                        <h3>Paving & Patching</h3>
+                        <p>Superpave hot-mix engineered for high-traffic (HT) or low-temp (LT) flexibility. Full sub-grade prep and laser grading for 20-30+ year lifespans.</p>
+                        <span class="tag">Hot-Mix Superpave</span>
+                    </div>
+                    <div class="service-card" data-cat="commercial">
+                        <h3>Line Marking & Striping</h3>
+                        <p>Graco LineLazer precision. Solvent-based reflective paint or hot-applied thermoplastic that lasts 5-8x longer than standard paint.</p>
+                        <span class="tag">AODA Compliant</span>
+                    </div>
+                    <div class="service-card highlight" data-cat="residential commercial">
+                        <h3>Oil-Based Sealcoating</h3>
+                        <p>True bitumen/rubber formula. Unlike cheap acrylic, this penetrates and restores the binder, tripling asphalt life at a fraction of the cost.</p>
+                        <img src="assets/sealcoat-finish.jpg" alt="Sealcoat Finish">
+                    </div>
+                    <div class="service-card" data-cat="residential commercial">
+                        <h3>Hot-Pour Crack Filling</h3>
+                        <p>Direct-fire rubberized sealant (200°C) that expands and contracts with Alberta's -40°C to +35°C swings without failing.</p>
+                        <span class="tag">Traffic-Ready in 20m</span>
+                    </div>
+                    <div class="service-card" data-cat="residential commercial">
+                        <h3>Infrared Seamless Repair</h3>
+                        <p>300°C infrared heating recycles existing asphalt for zero cold joints. Perfect for potholes and utility cuts, even in mid-winter.</p>
+                        <img src="assets/infrared-repair.jpg" alt="Infrared Repair">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="estimator" class="estimator-section reveal">
+            <div class="container">
+                <div class="estimator-card">
+                    <div class="estimator-inputs">
+                        <h2>Instant Project Estimator</h2>
+                        <div class="input-group">
+                            <label>Property Type</label>
+                            <div class="pill-group" id="est-property">
+                                <button class="pill active" data-val="Residential">Residential</button>
+                                <button class="pill" data-val="Commercial">Commercial</button>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Primary Service</label>
+                            <select id="est-service">
+                                <option value="Sealcoating & Crack Fill">Sealcoating & Crack Fill</option>
+                                <option value="Infrared Patching">Infrared Patching</option>
+                                <option value="Full Superpave Paving">Full Superpave Paving</option>
+                                <option value="Commercial Striping">Commercial Striping</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Approx. Area: <span id="area-val">2500</span> sq ft</label>
+                            <input type="range" min="400" max="25000" step="100" value="2500" id="area-slider">
+                        </div>
+                    </div>
+                    <div class="estimator-output">
+                        <div class="output-item">
+                            <small>Recommended Method</small>
+                            <p id="out-method">Professional Oil-Based Seal</p>
+                        </div>
+                        <div class="output-item">
+                            <small>Expected Lifespan Extension</small>
+                            <p id="out-life">+4 to 6 Years</p>
+                        </div>
+                        <div class="output-item highlight">
+                            <small>Estimated Savings</small>
+                            <p id="out-savings">Save ~70% vs Repaving</p>
+                        </div>
+                        <button class="btn btn-primary full-width" id="use-est-details">Use These Details in My Quote</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="process-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>One Crew. Start to Finish.</h2>
+                </div>
+                <div class="timeline">
+                    <div class="step">
+                        <span class="step-num">01</span>
+                        <h4>Site Walk & Straight Talk</h4>
+                        <p>We assess drainage and base integrity. No fluff, just honest physics.</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-num">02</span>
+                        <h4>Prep, Base & Drainage</h4>
+                        <p>The most critical step. We ensure a solid granular base before any hot-mix touches the ground.</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-num">03</span>
+                        <h4>Hot-Mix, Infrared or Seal</h4>
+                        <p>Application using commercial-grade equipment and 100% compaction standards.</p>
+                    </div>
+                    <div class="step">
+                        <span class="step-num">04</span>
+                        <h4>Cure & 2-Year Backing</h4>
+                        <p>Final inspection and our signature 2-year workmanship warranty begins.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="specs" class="technical-tabs reveal">
+            <div class="container">
+                <div class="tabs-header">
+                    <h2>Technical Deep-Dive</h2>
+                    <p>We use the highest spec materials available in the Canadian market.</p>
+                </div>
+                <div class="tabs-container">
+                    <div class="tab-list" role="tablist">
+                        <button class="tab-btn active" role="tab" aria-selected="true" data-target="tab-seal">Oil-Based Sealcoating</button>
+                        <button class="tab-btn" role="tab" aria-selected="false" data-target="tab-striping">Striping Specs</button>
+                        <button class="tab-btn" role="tab" aria-selected="false" data-target="tab-infrared">Infrared Tech</button>
+                        <button class="tab-btn" role="tab" aria-selected="false" data-target="tab-crack">Hot-Pour Rubber</button>
+                    </div>
+                    <div class="tab-content active" id="tab-seal" role="tabpanel">
+                        <div class="tab-inner">
+                            <div class="tab-text">
+                                <h3>Refined Tar & Polymer Rubber Bitumen</h3>
+                                <p>We never use cheap acrylic or latex water-based sealers. Our formula is a true bitumen-based rejuvenator that bonds at a molecular level with your existing asphalt.</p>
+                                <ul>
+                                    <li>Blocks UV Oxidation & Water Penetration</li>
+                                    <li>Resists Oil, Gas, and De-icing Chemicals</li>
+                                    <li>Restores Rich Jet-Black Satin Finish</li>
+                                    <li>Maintenance Interval: Every 2-4 Years</li>
+                                </ul>
+                            </div>
+                            <div class="tab-img"><img src="assets/sealcoat-finish.jpg" alt="Sealcoat Detail"></div>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="tab-striping" role="tabpanel">
+                        <div class="tab-inner">
+                            <div class="tab-text">
+                                <h3>Thermoplastic & Solvent Striping</h3>
+                                <p>Standard paint wears out in one Alberta winter. We offer hot-applied thermoplastic for high-wear zones like stop bars and crosswalks.</p>
+                                <ul>
+                                    <li>Reflective Glass Beads for Night Visibility</li>
+                                    <li>Alberta Transportation & AODA Compliant</li>
+                                    <li>Graco LineLazer Precision Application</li>
+                                </ul>
+                            </div>
+                            <div class="tab-img"><img src="assets/commercial-striping.jpg" alt="Striping Detail"></div>
+                        </div>
+                    </div>
+                    <!-- Other tabs handled by JS -->
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-guarantee reveal">
+            <div class="container grid-2">
+                <div class="guarantee-card">
+                    <h2>Our Promise</h2>
+                    <div class="promise-item">
+                        <strong>2-Year Workmanship Warranty</strong>
+                        <p>If it fails due to our application, we fix it. Period.</p>
+                    </div>
+                    <div class="promise-item">
+                        <strong>30-Day Satisfaction Guarantee</strong>
+                        <p>We don't leave the site until you're happy with the finish.</p>
+                    </div>
+                    <div class="direct-call">
+                        <p>Questions? Talk to the actual crew:</p>
+                        <a href="tel:+18255563233">+1 (825) 556-3233</a>
+                    </div>
+                </div>
+                <div class="faq-accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">How long does asphalt need to cure?</button>
+                        <div class="accordion-panel"><p>For new paving, wait 24-48 hours before driving. For sealcoating, 24 hours is usually sufficient. In high humidity, we recommend a full 48 hours.</p></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">Why oil-based vs. water-based sealer?</button>
+                        <div class="accordion-panel"><p>Water-based (acrylic) sits on top like paint and peels. Oil-based bitumen penetrates the surface, replenishing the oils lost to the sun and salt, keeping the asphalt flexible.</p></div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger">Can you pave in the winter?</button>
+                        <div class="accordion-panel"><p>Full paving requires warm ground temperatures. However, our Infrared Hotbox tech allows us to perform permanent pothole repairs even in -20°C January weather.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quote" class="quote-section reveal">
+            <div class="container">
+                <div class="quote-grid">
+                    <div class="quote-form-container">
+                        <h2>Free Estimate</h2>
+                        <form id="estimate-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Property Type</label>
+                                    <div class="pill-group" id="form-property">
+                                        <button type="button" class="pill active" data-val="Residential">Residential</button>
+                                        <button type="button" class="pill" data-val="Commercial">Commercial</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Services Needed</label>
+                                <div class="checkbox-grid">
+                                    <label><input type="checkbox" name="service" value="Paving"> Paving</label>
+                                    <label><input type="checkbox" name="service" value="Sealcoating"> Sealcoating</label>
+                                    <label><input type="checkbox" name="service" value="Crack Fill"> Crack Fill</label>
+                                    <label><input type="checkbox" name="service" value="Infrared"> Infrared Repair</label>
+                                    <label><input type="checkbox" name="service" value="Striping"> Striping</label>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><input type="text" id="form-name" placeholder="Your Name" required></div>
+                                <div class="form-group"><input type="tel" id="form-phone" placeholder="Phone Number" required></div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><input type="email" id="form-email" placeholder="Email Address" required></div>
+                                <div class="form-group"><input type="text" id="form-city" placeholder="City/Town (Alberta)" required></div>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="form-notes" placeholder="Project details, approximate square footage, or specific concerns..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary full-width">Send Estimate Request</button>
+                        </form>
+                        <div id="form-success" class="success-card hidden">
+                            <h3>Request Sent!</h3>
+                            <p>We've received your details. A crew lead will call you shortly.</p>
+                            <div class="success-actions">
+                                <button id="open-email" class="btn btn-outline">Open in Email App</button>
+                                <button id="copy-summary" class="btn btn-outline">Copy Summary</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <img src="assets/logo.png" alt="NewDriveways" class="white-logo">
+                <div class="footer-contact">
+                    <a href="tel:+18255563233">+1 (825) 556-3233</a>
+                    <a href="mailto:newdriveways@hotmail.com">newdriveways@hotmail.com</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NewDriveways. All Rights Reserved. Serving Alberta.</p>
+                <div class="payment-badges">
+                    <span>Visa</span><span>MC</span><span>Amex</span><span>Cash</span><span>Cheque</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
