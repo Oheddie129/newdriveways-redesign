@@ -8,13 +8,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
     <header class="glass-header">
         <div class="container">
             <nav>
-                <a href="#" class="logo-link">
+                <a href="#top" class="logo-link" aria-label="NewDriveways home">
                     <img src="assets/logo.png" alt="NewDriveways Logo" class="white-logo">
                 </a>
                 <ul class="nav-links">
@@ -22,14 +23,25 @@
                     <li><a href="#restoration">Before & After</a></li>
                     <li><a href="#estimator">Estimator</a></li>
                     <li><a href="#specs">Specs</a></li>
+                    <li><a href="#datasheets">Data Sheets</a></li>
                     <li><a href="#faq">FAQ</a></li>
                 </ul>
                 <div class="nav-cta">
                     <a href="tel:+18255563233" class="phone-link">+1 (825) 556-3233</a>
                     <a href="#quote" class="btn btn-primary">Free Estimate</a>
                 </div>
-                <button class="mobile-toggle" aria-label="Toggle Menu"><span></span></button>
+                <button class="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
             </nav>
+            <div class="mobile-menu" id="mobile-menu" hidden>
+                <a href="#services">Services</a>
+                <a href="#restoration">Before &amp; After</a>
+                <a href="#estimator">Estimator</a>
+                <a href="#specs">Specs</a>
+                <a href="#datasheets">Data Sheets</a>
+                <a href="#faq">FAQ</a>
+                <a href="tel:+18255563233" class="phone-link">+1 (825) 556-3233</a>
+                <a href="#quote" class="btn btn-primary">Free Estimate</a>
+            </div>
         </div>
     </header>
 
@@ -41,9 +53,9 @@
                     <h1>Built for -40°C.<br>Priced Like Neighbors.</h1>
                     <p class="subcopy">We don't just lay asphalt; we engineer it for the Alberta freeze-thaw cycle. From residential driveways to commercial lots, we provide 16+ years of honest work that actually lasts.</p>
                     <div class="hero-filters">
-                        <button class="filter-pill active" data-type="all">All Work</button>
-                        <button class="filter-pill" data-type="residential">Residential</button>
-                        <button class="filter-pill" data-type="commercial">Commercial</button>
+                        <button type="button" class="filter-pill active" data-type="all" aria-pressed="true">All Work</button>
+                        <button type="button" class="filter-pill" data-type="residential" aria-pressed="false">Residential</button>
+                        <button type="button" class="filter-pill" data-type="commercial" aria-pressed="false">Commercial</button>
                     </div>
                     <div class="hero-actions">
                         <a href="#quote" class="btn btn-primary">Get a Free Estimate</a>
@@ -94,7 +106,8 @@
                         <div class="img foreground-img" style="background-image: url('assets/before-driveway.jpg');">
                             <span class="label before">Before: Oxidized & Cracked</span>
                         </div>
-                        <input type="range" min="1" max="100" value="50" class="slider" id="compare-slider">
+                        <input type="range" min="0" max="100" value="50" class="slider" id="compare-slider" aria-label="Drag to compare before and after">
+                        <span class="drag-hint" aria-hidden="true">&#8596; Drag to compare</span>
                         <div class="slider-button"></div>
                     </div>
                 </div>
@@ -112,26 +125,46 @@
                         <h3>Paving & Patching</h3>
                         <p>Superpave hot-mix engineered for high-traffic (HT) or low-temp (LT) flexibility. Full sub-grade prep and laser grading for 20-30+ year lifespans.</p>
                         <span class="tag">Hot-Mix Superpave</span>
+                        <div class="card-actions">
+                            <a href="#quote" class="card-cta" data-service="Paving">Get a Quote <span aria-hidden="true">&rarr;</span></a>
+                            <a href="assets/pds/Lafarge-Hot-Mix-Asphalt-SDS.pdf" class="card-pds" target="_blank" rel="noopener">Data Sheet (PDF)</a>
+                        </div>
                     </div>
                     <div class="service-card" data-cat="commercial">
                         <h3>Line Marking & Striping</h3>
                         <p>Graco LineLazer precision. Solvent-based reflective paint or hot-applied thermoplastic that lasts 5-8x longer than standard paint.</p>
                         <span class="tag">AODA Compliant</span>
+                        <div class="card-actions">
+                            <a href="#quote" class="card-cta" data-service="Striping">Get a Quote <span aria-hidden="true">&rarr;</span></a>
+                            <a href="assets/pds/Promar-Traffic-Marking-Paint-SDS.pdf" class="card-pds" target="_blank" rel="noopener">Data Sheet (PDF)</a>
+                        </div>
                     </div>
                     <div class="service-card highlight" data-cat="residential commercial">
                         <h3>Oil-Based Sealcoating</h3>
                         <p>True bitumen/rubber formula. Unlike cheap acrylic, this penetrates and restores the binder, tripling asphalt life at a fraction of the cost.</p>
                         <img src="assets/sealcoat-finish.jpg" alt="Sealcoat Finish">
+                        <div class="card-actions">
+                            <a href="#quote" class="card-cta" data-service="Sealcoating">Get a Quote <span aria-hidden="true">&rarr;</span></a>
+                            <a href="assets/pds/PDQ-Bulk-Sealer-Jet-Black-TDS.pdf" class="card-pds" target="_blank" rel="noopener">Data Sheet (PDF)</a>
+                        </div>
                     </div>
                     <div class="service-card" data-cat="residential commercial">
                         <h3>Hot-Pour Crack Filling</h3>
                         <p>Direct-fire rubberized sealant (200°C) that expands and contracts with Alberta's -40°C to +35°C swings without failing.</p>
                         <span class="tag">Traffic-Ready in 20m</span>
+                        <div class="card-actions">
+                            <a href="#quote" class="card-cta" data-service="Crack Fill">Get a Quote <span aria-hidden="true">&rarr;</span></a>
+                            <a href="assets/pds/Elastoflex-114-Crack-Sealant-TDS.pdf" class="card-pds" target="_blank" rel="noopener">Data Sheet (PDF)</a>
+                        </div>
                     </div>
                     <div class="service-card" data-cat="residential commercial">
                         <h3>Infrared Seamless Repair</h3>
                         <p>300°C infrared heating recycles existing asphalt for zero cold joints. Perfect for potholes and utility cuts, even in mid-winter.</p>
                         <img src="assets/infrared-repair.jpg" alt="Infrared Repair">
+                        <div class="card-actions">
+                            <a href="#quote" class="card-cta" data-service="Infrared">Get a Quote <span aria-hidden="true">&rarr;</span></a>
+                            <a href="assets/pds/STA-FLEX-Trowel-Grade-TDS.pdf" class="card-pds" target="_blank" rel="noopener">Data Sheet (PDF)</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -145,8 +178,8 @@
                         <div class="input-group">
                             <label>Property Type</label>
                             <div class="pill-group" id="est-property">
-                                <button class="pill active" data-val="Residential">Residential</button>
-                                <button class="pill" data-val="Commercial">Commercial</button>
+                                <button type="button" class="pill active" data-val="Residential" aria-pressed="true">Residential</button>
+                                <button type="button" class="pill" data-val="Commercial" aria-pressed="false">Commercial</button>
                             </div>
                         </div>
                         <div class="input-group">
@@ -164,6 +197,10 @@
                         </div>
                     </div>
                     <div class="estimator-output">
+                        <div class="output-item est-meta">
+                            <small>Your Project</small>
+                            <p id="out-project">Residential &middot; 2,500 sq ft</p>
+                        </div>
                         <div class="output-item">
                             <small>Recommended Method</small>
                             <p id="out-method">Professional Oil-Based Seal</p>
@@ -254,7 +291,102 @@
                             <div class="tab-img"><img src="assets/commercial-striping.jpg" alt="Striping Detail"></div>
                         </div>
                     </div>
-                    <!-- Other tabs handled by JS -->
+                    <div class="tab-content" id="tab-infrared" role="tabpanel">
+                        <div class="tab-inner">
+                            <div class="tab-text">
+                                <h3>300&deg;C Infrared Seamless Repair</h3>
+                                <p>Infrared heaters bring the existing asphalt back to a workable temperature so new hot-mix bonds thermally with the old surface. No cold joints, no saw-cut seams, and repairs can be done through the Alberta winter.</p>
+                                <ul>
+                                    <li>Zero Cold Joints: New and Old Asphalt Fuse Together</li>
+                                    <li>Repairs Potholes, Utility Cuts, and Depressions</li>
+                                    <li>Works in Sub-Zero Conditions Down to -20&deg;C</li>
+                                    <li>Faster and Cleaner than Saw-Cut Remove &amp; Replace</li>
+                                </ul>
+                            </div>
+                            <div class="tab-img"><img src="assets/infrared-repair.jpg" alt="Infrared Repair Detail" loading="lazy"></div>
+                        </div>
+                    </div>
+                    <div class="tab-content" id="tab-crack" role="tabpanel">
+                        <div class="tab-inner">
+                            <div class="tab-text">
+                                <h3>Direct-Fire Rubberized Crack Sealant</h3>
+                                <p>We heat rubberized hot-pour sealant to about 200&deg;C and fill cleaned cracks so water can't reach the base. The rubber stays flexible through -40&deg;C to +35&deg;C swings instead of cracking out like cheap fillers.</p>
+                                <ul>
+                                    <li>Flexible Polymer-Modified Rubber Formula</li>
+                                    <li>Stops Water Infiltration and Freeze-Thaw Damage</li>
+                                    <li>Traffic-Ready in About 20 Minutes</li>
+                                    <li>Best Paired with Oil-Based Sealcoating</li>
+                                </ul>
+                            </div>
+                            <div class="tab-img"><img src="assets/before-driveway.jpg" alt="Cracked Asphalt Before Hot-Pour Repair" loading="lazy"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="datasheets" class="pds-section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Product Data Sheets</h2>
+                    <p>Want to know exactly what goes on your asphalt? Preview or download the manufacturer data sheets for the materials we use.</p>
+                </div>
+                <div class="pds-grid">
+                    <article class="pds-card">
+                        <span class="pds-icon" aria-hidden="true">PDF</span>
+                        <h3>PDQ Bulk Sealer Jet Black</h3>
+                        <p>Oil-based cut-back sealcoat that restores the binder and blocks UV and water.</p>
+                        <span class="pds-type">Technical Data Sheet</span>
+                        <div class="pds-actions">
+                            <button type="button" class="btn btn-outline pds-preview" data-pdf="assets/pds/PDQ-Bulk-Sealer-Jet-Black-TDS.pdf" data-title="PDQ Bulk Sealer Jet Black">Preview</button>
+                            <a href="assets/pds/PDQ-Bulk-Sealer-Jet-Black-TDS.pdf" class="btn btn-primary pds-download" download>Download</a>
+                            <a href="#quote" class="pds-request" data-service="Sealcoating" data-product="PDQ Bulk Sealer Jet Black">Request This Sheet &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="pds-card">
+                        <span class="pds-icon" aria-hidden="true">PDF</span>
+                        <h3>Elastoflex 114 Crack Sealant</h3>
+                        <p>Hot-applied, polymer-modified rubber sealant for cracks and joints in asphalt.</p>
+                        <span class="pds-type">Technical Data Sheet</span>
+                        <div class="pds-actions">
+                            <button type="button" class="btn btn-outline pds-preview" data-pdf="assets/pds/Elastoflex-114-Crack-Sealant-TDS.pdf" data-title="Elastoflex 114 Crack Sealant">Preview</button>
+                            <a href="assets/pds/Elastoflex-114-Crack-Sealant-TDS.pdf" class="btn btn-primary pds-download" download>Download</a>
+                            <a href="#quote" class="pds-request" data-service="Crack Fill" data-product="Elastoflex 114 Crack Sealant">Request This Sheet &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="pds-card">
+                        <span class="pds-icon" aria-hidden="true">PDF</span>
+                        <h3>Lafarge Hot Mix Asphalt</h3>
+                        <p>Safety and product data for the hot-mix asphalt used in paving and patching.</p>
+                        <span class="pds-type">Safety Data Sheet</span>
+                        <div class="pds-actions">
+                            <button type="button" class="btn btn-outline pds-preview" data-pdf="assets/pds/Lafarge-Hot-Mix-Asphalt-SDS.pdf" data-title="Lafarge Hot Mix Asphalt">Preview</button>
+                            <a href="assets/pds/Lafarge-Hot-Mix-Asphalt-SDS.pdf" class="btn btn-primary pds-download" download>Download</a>
+                            <a href="#quote" class="pds-request" data-service="Paving" data-product="Lafarge Hot Mix Asphalt">Request This Sheet &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="pds-card">
+                        <span class="pds-icon" aria-hidden="true">PDF</span>
+                        <h3>PROMAR Traffic Marking Paint</h3>
+                        <p>Solvent-based acrylic traffic paint used for durable line marking and striping.</p>
+                        <span class="pds-type">Safety Data Sheet</span>
+                        <div class="pds-actions">
+                            <button type="button" class="btn btn-outline pds-preview" data-pdf="assets/pds/Promar-Traffic-Marking-Paint-SDS.pdf" data-title="PROMAR Traffic Marking Paint">Preview</button>
+                            <a href="assets/pds/Promar-Traffic-Marking-Paint-SDS.pdf" class="btn btn-primary pds-download" download>Download</a>
+                            <a href="#quote" class="pds-request" data-service="Striping" data-product="PROMAR Traffic Marking Paint">Request This Sheet &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="pds-card">
+                        <span class="pds-icon" aria-hidden="true">PDF</span>
+                        <h3>STA-FLEX Trowel Grade</h3>
+                        <p>Heavy-bodied patching product for repairing badly cracked asphalt surfaces.</p>
+                        <span class="pds-type">Technical Data Sheet</span>
+                        <div class="pds-actions">
+                            <button type="button" class="btn btn-outline pds-preview" data-pdf="assets/pds/STA-FLEX-Trowel-Grade-TDS.pdf" data-title="STA-FLEX Trowel Grade">Preview</button>
+                            <a href="assets/pds/STA-FLEX-Trowel-Grade-TDS.pdf" class="btn btn-primary pds-download" download>Download</a>
+                            <a href="#quote" class="pds-request" data-service="Infrared" data-product="STA-FLEX Trowel Grade">Request This Sheet &rarr;</a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -278,15 +410,15 @@
                 </div>
                 <div class="faq-accordion">
                     <div class="accordion-item">
-                        <button class="accordion-trigger">How long does asphalt need to cure?</button>
+                        <button type="button" class="accordion-trigger" aria-expanded="false">How long does asphalt need to cure?</button>
                         <div class="accordion-panel"><p>For new paving, wait 24-48 hours before driving. For sealcoating, 24 hours is usually sufficient. In high humidity, we recommend a full 48 hours.</p></div>
                     </div>
                     <div class="accordion-item">
-                        <button class="accordion-trigger">Why oil-based vs. water-based sealer?</button>
+                        <button type="button" class="accordion-trigger" aria-expanded="false">Why oil-based vs. water-based sealer?</button>
                         <div class="accordion-panel"><p>Water-based (acrylic) sits on top like paint and peels. Oil-based bitumen penetrates the surface, replenishing the oils lost to the sun and salt, keeping the asphalt flexible.</p></div>
                     </div>
                     <div class="accordion-item">
-                        <button class="accordion-trigger">Can you pave in the winter?</button>
+                        <button type="button" class="accordion-trigger" aria-expanded="false">Can you pave in the winter?</button>
                         <div class="accordion-panel"><p>Full paving requires warm ground temperatures. However, our Infrared Hotbox tech allows us to perform permanent pothole repairs even in -20°C January weather.</p></div>
                     </div>
                 </div>
@@ -329,14 +461,17 @@
                             <div class="form-group">
                                 <textarea id="form-notes" placeholder="Project details, approximate square footage, or specific concerns..."></textarea>
                             </div>
+                            <p class="form-error hidden" id="form-error" role="alert"></p>
                             <button type="submit" class="btn btn-primary full-width">Send Estimate Request</button>
                         </form>
                         <div id="form-success" class="success-card hidden">
-                            <h3>Request Sent!</h3>
-                            <p>We've received your details. A crew lead will call you shortly.</p>
+                            <h3>Thanks, <span id="success-name">friend</span>!</h3>
+                            <p>Your estimate request is ready. Tap <strong>Open in Email App</strong> to send it straight to our crew, or call <a href="tel:+18255563233">+1 (825) 556-3233</a>. We'll get back to you shortly.</p>
+                            <pre id="success-summary" class="success-summary"></pre>
                             <div class="success-actions">
-                                <button id="open-email" class="btn btn-outline">Open in Email App</button>
-                                <button id="copy-summary" class="btn btn-outline">Copy Summary</button>
+                                <a id="open-email" href="mailto:newdriveways@hotmail.com" class="btn btn-outline">Open in Email App</a>
+                                <button type="button" id="copy-summary" class="btn btn-outline">Copy Summary</button>
+                                <button type="button" id="reset-form" class="btn btn-outline">Send Another Request</button>
                             </div>
                         </div>
                     </div>
@@ -356,12 +491,29 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 NewDriveways. All Rights Reserved. Serving Alberta.</p>
+                <nav class="footer-links" aria-label="Footer"><a href="#services">Services</a><a href="#restoration">Before &amp; After</a><a href="#estimator">Estimator</a><a href="#specs">Specs</a><a href="#datasheets">Data Sheets</a><a href="#faq">FAQ</a><a href="#quote">Free Estimate</a><a href="#top">Back to Top &uarr;</a></nav>
                 <div class="payment-badges">
                     <span>Visa</span><span>MC</span><span>Amex</span><span>Cash</span><span>Cheque</span>
                 </div>
             </div>
         </div>
     </footer>
+
+    <div class="pds-modal" id="pds-modal" hidden role="dialog" aria-modal="true" aria-labelledby="pds-modal-title">
+        <div class="pds-modal-backdrop" data-close></div>
+        <div class="pds-modal-box">
+            <div class="pds-modal-head">
+                <h3 id="pds-modal-title">Product Data Sheet</h3>
+                <div class="pds-modal-tools">
+                    <a href="assets/pds/PDQ-Bulk-Sealer-Jet-Black-TDS.pdf" id="pds-modal-open" data-no-scroll class="btn btn-outline" target="_blank" rel="noopener">Open in New Tab</a>
+                    <a href="assets/pds/PDQ-Bulk-Sealer-Jet-Black-TDS.pdf" id="pds-modal-download" data-no-scroll class="btn btn-primary" download>Download</a>
+                    <button type="button" class="pds-modal-close" data-close aria-label="Close preview">&times;</button>
+                </div>
+            </div>
+            <iframe id="pds-modal-frame" title="Product Data Sheet preview"></iframe>
+            <p class="pds-modal-fallback">Can't see the preview? <a href="assets/pds/PDQ-Bulk-Sealer-Jet-Black-TDS.pdf" id="pds-modal-fallback-link" data-no-scroll target="_blank" rel="noopener">Open the PDF here</a>.</p>
+        </div>
+    </div>
 
     <script src="app.js"></script>
 </body>
